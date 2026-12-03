@@ -50,6 +50,22 @@
       "generado_en": "2026-11-23"
     },
     {
+      "informe": "pqrsdf",
+      "periodo": "2026-11",
+      "periodicidad": "mensual",
+      "titulo": {
+        "es": "Informe General de PQRSDF",
+        "en": "PQRSDF General Report"
+      },
+      "archivo": "informe-general-pqrsdf-2026-11.pdf",
+      "sitio": "https://men-src.github.io/publicaciones-pqrsdf",
+      "bytes": 2312968,
+      "paginas": 42,
+      "corte": "2026-11-30",
+      "actualizacion_id": 111,
+      "generado_en": "2026-12-03"
+    },
+    {
       "informe": "tramites",
       "periodo": "2026-10",
       "titulo": {
@@ -103,12 +119,12 @@
         "en": "PQRSDF General Report"
       },
       "archivo": "informe-general-pqrsdf-2026-10.pdf",
-      "bytes": 2299445,
+      "sitio": "https://men-src.github.io/publicaciones-pqrsdf",
+      "bytes": 2300764,
       "paginas": 42,
       "corte": "2026-10-31",
-      "actualizacion_id": 81,
-      "generado_en": "2026-11-05",
-      "sitio": "https://men-src.github.io/publicaciones-pqrsdf"
+      "actualizacion_id": 111,
+      "generado_en": "2026-12-03"
     },
     {
       "informe": "legalizaciones",
@@ -4894,14 +4910,14 @@
       "generado_en": "2026-11-13"
     }
   ],
-  "actualizado_en": "2026-11-23T17:05:01-05:00",
+  "actualizado_en": "2026-12-03T09:23:37-05:00",
   "portadas": {
     "pqrsdf": {
       "archivo": "pqrsdf/portada.png",
-      "periodo": "2026-10",
+      "periodo": "2026-11",
       "ancho": 1224,
       "alto": 942,
-      "bytes": 76352
+      "bytes": 77320
     },
     "comunicaciones": {
       "archivo": "comunicaciones/portada.png",
